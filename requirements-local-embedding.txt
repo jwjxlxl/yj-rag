@@ -1,0 +1,6 @@
+# Optional local embedding provider. Includes the online backend dependencies.
+-r requirements.txt
+
+# PyTorch is a transitive dependency. For GPU use, select a suitable PyTorch
+# build for the target platform/CUDA before resolving this optional file.
+sentence-transformers>=3.0,<6.0

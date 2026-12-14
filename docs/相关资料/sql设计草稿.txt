@@ -1,0 +1,27 @@
+
+客户表
+id 自增
+客户姓名 varchar
+客户年龄 int
+客户性别 varchar
+客户学历 varchar
+客户手机号码 varchar
+客户邮箱 varchar
+录入时间 datetime
+更新时间 datetime
+录入人 varchar (谁录入的这条数据)
+录入渠道 varchar （0，AI录入； 1，手动录入； 2，其他来源）
+客户状态 varchar (0,未联系； 1，已联系无意向； 2，已联系有意向； 3，已来访； 4，已来访未成交； 5，已来访已成交)
+客户原始信息 text
+
+
+
+日报表
+
+id auto_inc
+title
+desc
+content
+create_by
+create_time
+carbon_copy
