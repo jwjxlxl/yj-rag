@@ -4,9 +4,11 @@ Python + FastAPI 服务，采用 MVC 与 Service/Repository 分层，附带无�
 
 元数据使用 MySQL，向量使用 Milvus AutoID。默认检索为 dense + Milvus 原生 BM25，通过 RRF 融合，不依赖独立重排模型。默认回答使用千问在线模型，本地 Embedding 为可选 Provider。
 
+首次部署与联调请阅读[环境搭建、启动、测试与排错手册](docs/deployment-and-testing-guide.md)，包含 Docker 部署、集中配置和可复制的 curl 测试命令。
+
 ## 快速启动
 
-需要 Python 3.11+、MySQL 8.x、支持原生 BM25 的 Milvus 2.6.x。本机开发测试使用 Python 3.12.12 / PyMilvus 2.6.18。先用对应版本的[官方 Milvus Standalone 部署说明](https://milvus.io/docs/install_standalone-docker-compose.md)准备服务，并为 MySQL 创建应用数据库及账号。
+推荐 Python 3.12、MySQL 8.x，以及支持原生 BM25 的 Milvus Standalone。本机开发测试使用 Python 3.12.12 / PyMilvus 2.6.18；目标 Milvus 3.0.7 已通过短文本入库、混合检索和清理专项验证，完整部署验收范围见实现记录。先用对应版本的[官方 Milvus Standalone 部署说明](https://milvus.io/docs/install_standalone-docker-compose.md)准备服务，并为 MySQL 创建应用数据库及账号。
 
 在项目根目录执行，以下使用 PowerShell 路径。启动脚本自身兼容 Python 3.8，会查找并验证已安装的 **Python 3.12**，再创建项目虚拟环境：
 
